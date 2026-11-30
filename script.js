@@ -1,4 +1,4 @@
-/* Bizcom Legal — interactions */
+/* Lexora Legal — interactions */
 (() => {
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;

@@ -1,4 +1,4 @@
-// Generates the enhanced Bizcom Legal logo set as outlined SVGs.
+// Generates the enhanced Lexora Legal logo set as outlined SVGs.
 import opentype from 'opentype.js';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -35,7 +35,7 @@ function mono(blade) {
 // 1) Stacked lockup (original composition, refined)
 function stacked(legalColor, bladeColor) {
   const size = 20, tr = 0.14;
-  const a = text('BIZCOM', F800, size, tr), sp = size * 0.42, b = text('LEGAL', F600, size, tr);
+  const a = text('LEXORA', F800, size, tr), sp = size * 0.42, b = text('LEGAL', F600, size, tr);
   const total = a.width + sp + b.width, s = 121.5 / total;
   const ch = capH(F800, size) * s, y = 60.5 + 13 + ch;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 133.5 ${(y + 6).toFixed(1)}">` + mono(bladeColor) +
@@ -47,7 +47,7 @@ function stacked(legalColor, bladeColor) {
 function horizontal(legalColor, bladeColor) {
   const k = 0.62, mw = 121.5 * k, mh = 60.5 * k; // monogram scaled
   const size = 17, tr = 0.2;
-  const a = text('BIZCOM', F800, size, tr), b = text('LEGAL', F600, size, tr);
+  const a = text('LEXORA', F800, size, tr), b = text('LEGAL', F600, size, tr);
   const ch = capH(F800, size);
   const gap = (mh - ch * 2) ; // distribute: two cap lines fill monogram height
   const x0 = mw + 13, y1 = ch, y2 = mh;

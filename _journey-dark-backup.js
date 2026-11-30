@@ -1,4 +1,4 @@
-/* Bizcom Legal — "The Path" scroll journey
+/* Lexora Legal — "The Path" scroll journey
    A fixed WebGL world (three.js) that the camera flies through as you scroll:
    arrive at the 3D monogram → fly through the B's window → practice-area
    gallery → three process gates → voices → the mark again, where you begin. */

@@ -1,11 +1,11 @@
-// Static site builder for the Bizcom Legal redesign.  Run: node build.mjs
+// Static site builder for the Lexora Legal redesign.  Run: node build.mjs
 import fs from 'node:fs';
 
 const V = '2.0';
 const B = 'M0 0H59C65.4 0 69 3.6 69 10V27.6L66.4 31L71 35.6V50.6C71 56.8 67.3 60.5 61.1 60.5H0V23.5H48.4L50.6 21.3V15.7L48.4 13.5H0ZM17 37H50.8L53 39.2V44.8L50.8 47H17Z';
 const BL = 'M77.6 47H121.5V60.5H70.2C74.6 58.6 77.6 54.2 77.6 47Z';
 const PHONE = '+61 3 9108 4865', TEL = 'tel:+61391084865', MOB = '+61 421 327 828', MOBTEL = 'tel:+61421327828';
-const EMAIL = 'lynn@bizcomlegal.com.au', WA = 'https://wa.me/61414822108';
+const EMAIL = 'lynn@lexoralegal.com.au', WA = 'https://wa.me/61414822108';
 const ADDR = 'Suite 25, Third Floor, 2 Brandon Park Drive, Wheelers Hill VIC 3150';
 
 const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
@@ -49,11 +49,11 @@ const TESTI = [
   [1, 'Lynn provided clear, practical advice on our commercial lease&hellip;', 'J. Mitchell', 'Small business owner'],
   [2, 'We needed help with a property settlement and wills&hellip;', 'S. Chen', 'Client'],
   [3, 'Professional, knowledgeable and focused on the best outcome&hellip;', 'M. Roberts', 'Property client'],
-  [5, 'Bizcom Legal helped us navigate a complex commercial dispute&hellip;', 'D. Thompson', 'Business owner'],
+  [5, 'Lexora Legal helped us navigate a complex commercial dispute&hellip;', 'D. Thompson', 'Business owner'],
   [6, 'Lynn made the process of updating our wills simple&hellip;', 'K. Williams', 'Estate planning client'],
   [7, 'Outstanding property law advice&hellip;', 'R. Anderson', 'Property investor'],
   [8, 'Professional, efficient, and results-driven&hellip;', 'L. Martinez', 'Corporate client'],
-  [9, 'Highly recommend Bizcom Legal for commercial law&hellip;', 'T. Brown', 'Entrepreneur'],
+  [9, 'Highly recommend Lexora Legal for commercial law&hellip;', 'T. Brown', 'Entrepreneur'],
 ];
 
 const form = (id, title = 'Make a confidential enquiry', sub = 'Tell us about your matter and we will be in touch within one business day.') => `
@@ -72,7 +72,7 @@ const form = (id, title = 'Make a confidential enquiry', sub = 'Tell us about yo
     <p class="form__note">Confidential. By submitting you agree to our <a href="privacy.html">Privacy Policy</a> and consent to us contacting you about your enquiry.</p>
     <button class="btn btn--red" type="submit">Send request ${arrow}</button>
   </div>
-  <div class="form__ok" role="status" aria-live="polite">${blade}<h4>Thank you — enquiry received.</h4><p>A member of the Bizcom Legal team will respond within one business day.</p></div>
+  <div class="form__ok" role="status" aria-live="polite">${blade}<h4>Thank you — enquiry received.</h4><p>A member of the Lexora Legal team will respond within one business day.</p></div>
 </form>`;
 
 const footerMark = fs.readFileSync('assets/brand/logo-horizontal-reverse.svg', 'utf8').replace('<svg ', '<svg aria-hidden="true" ');
@@ -99,9 +99,9 @@ function page({ file, title, desc, body }) {
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav" data-nav>
   <div class="wrap nav__in">
-    <a class="nav__logo" href="index.html" aria-label="Bizcom Legal — home">
-      <img class="l-light" src="assets/brand/logo-horizontal-reverse.svg" alt="Bizcom Legal" width="160" height="40">
-      <img class="l-dark" src="assets/brand/logo-horizontal.svg" alt="Bizcom Legal" width="160" height="40">
+    <a class="nav__logo" href="index.html" aria-label="Lexora Legal — home">
+      <img class="l-light" src="assets/brand/logo-horizontal-reverse.svg" alt="Lexora Legal" width="160" height="40">
+      <img class="l-dark" src="assets/brand/logo-horizontal.svg" alt="Lexora Legal" width="160" height="40">
     </a>
     <nav class="nav__links" aria-label="Primary">${nav}</nav>
     <div class="nav__cta">
@@ -126,7 +126,7 @@ ${body}
   <div class="wrap">
     <div class="foot__big">
       <h2 class="rv">Practical advice. <em>Clear outcomes.</em></h2>
-      <a class="btn btn--red rv" data-d="1" href="contact.html">Speak with Bizcom Legal ${arrow}</a>
+      <a class="btn btn--red rv" data-d="1" href="contact.html">Speak with Lexora Legal ${arrow}</a>
     </div>
     <div class="foot__cols">
       <div>
@@ -138,13 +138,13 @@ ${body}
     </div>
     <div class="foot__auth"><span>Victorian Legal Jurisdiction</span><span>Law Institute of Victoria</span><span>Admitted — Supreme Court of Victoria</span></div>
     <div class="foot__base">
-      <span>© <span data-year>2026</span> Bizcom Legal. All rights reserved. General information only — not legal advice.</span>
-      <span>Developed &amp; managed by <a href="https://viralinbound.com" target="_blank" rel="noopener">Viral Inbound</a></span>
+      <span>© <span data-year>2026</span> Lexora Legal. All rights reserved. General information only — not legal advice.</span>
+      <span>Developed &amp; managed by <a href="https://growthloop.com" target="_blank" rel="noopener">Growthloop</a></span>
     </div>
     <div class="foot__mark">${footerMark}</div>
   </div>
 </footer>
-<a class="wa" href="${WA}" target="_blank" rel="noopener" aria-label="Message Bizcom Legal on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.06c-.24.68-1.42 1.3-1.95 1.35-.5.05-.97.23-3.28-.68-2.78-1.1-4.55-3.95-4.69-4.13-.14-.18-1.12-1.49-1.12-2.85 0-1.35.71-2.02.96-2.29.25-.27.55-.34.73-.34l.52.01c.17 0 .39-.06.61.47.24.55.8 1.92.87 2.06.07.14.12.3.02.48-.09.18-.14.3-.27.46l-.41.48c-.14.14-.28.29-.12.56.16.27.71 1.17 1.52 1.9 1.05.93 1.93 1.22 2.2 1.36.27.14.43.11.59-.07.16-.18.68-.79.86-1.07.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.06.11.06.66-.18 1.33z"/></svg></a>
+<a class="wa" href="${WA}" target="_blank" rel="noopener" aria-label="Message Lexora Legal on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.06c-.24.68-1.42 1.3-1.95 1.35-.5.05-.97.23-3.28-.68-2.78-1.1-4.55-3.95-4.69-4.13-.14-.18-1.12-1.49-1.12-2.85 0-1.35.71-2.02.96-2.29.25-.27.55-.34.73-.34l.52.01c.17 0 .39-.06.61.47.24.55.8 1.92.87 2.06.07.14.12.3.02.48-.09.18-.14.3-.27.46l-.41.48c-.14.14-.28.29-.12.56.16.27.71 1.17 1.52 1.9 1.05.93 1.93 1.22 2.2 1.36.27.14.43.11.59-.07.16-.18.68-.79.86-1.07.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.06.11.06.66-.18 1.33z"/></svg></a>
 <script src="script.js?v=${V}"></script>
 </body>
 </html>
@@ -188,7 +188,7 @@ const home = `
   <div class="hero__grid" aria-hidden="true"></div>
   ${markSvg('hero__mark')}
   <div class="wrap hero__in">
-    <span class="rv">${kicker('Bizcom Legal — Victorian law firm', true)}</span>
+    <span class="rv">${kicker('Lexora Legal — Victorian law firm', true)}</span>
     <h1 class="split">Commercial, Property &amp; <em>Dispute Resolution</em></h1>
     <p class="hero__lead rv" data-d="2"><b>Practical</b> legal advice, tailored to you. <b>Trusted</b> expertise across commercial, property and dispute resolution. <b>Clear</b> communication and outcomes that matter.</p>
     <div class="hero__actions rv" data-d="3">
@@ -210,9 +210,9 @@ const home = `
   <div class="wrap statement">
     <div class="rv">
       ${kicker('About the firm')}
-      <p class="statement__q">Lynn Saldanha is the Principal of Bizcom Legal — admitted to practice as a Solicitor and Barrister in the Supreme Court in <em>2009</em>, with expertise across commercial law, property law, family law and dispute resolution.</p>
+      <p class="statement__q">Lynn Saldanha is the Principal of Lexora Legal — admitted to practice as a Solicitor and Barrister in the Supreme Court in <em>2009</em>, with expertise across commercial law, property law, family law and dispute resolution.</p>
       <div class="tags"><span class="tag">LLB</span><span class="tag">GDLP</span><span class="tag">BA</span><span class="tag">Supreme Court, 2009</span></div>
-      <p style="margin-top:32px"><a class="link" href="about.html">More about Bizcom Legal ${arrow}</a></p>
+      <p style="margin-top:32px"><a class="link" href="about.html">More about Lexora Legal ${arrow}</a></p>
     </div>
     <div class="rv" data-d="1">
       ${kicker('Why choose us')}
@@ -244,10 +244,10 @@ const home = `
   <div class="ppreview" aria-hidden="true">${AREAS.map(a => `<img src="assets/${a.img}.png" data-k="${a.img}" alt="" loading="lazy">`).join('')}</div>
 </section>
 
-<section class="band" aria-label="The Bizcom approach">
+<section class="band" aria-label="The Lexora approach">
   <img src="assets/litigation.png" alt="" data-parallax loading="lazy">
   <div class="wrap">
-    <span class="rv">${kicker('The Bizcom approach', true)}</span>
+    <span class="rv">${kicker('The Lexora approach', true)}</span>
     <p class="band__q rv" data-d="1" style="margin-top:20px">Quality advice across a range of industries — <em>focused on the best outcomes for you.</em></p>
   </div>
 </section>
@@ -282,10 +282,10 @@ const home = `
     </div>
   </div>
 </section>
-${ctaDark('Speak with Bizcom Legal <em>about your matter</em>', 'New enquiries are typically acknowledged within one business day. Tell us what you need — we will point you in the right direction.')}`;
+${ctaDark('Speak with Lexora Legal <em>about your matter</em>', 'New enquiries are typically acknowledged within one business day. Tell us what you need — we will point you in the right direction.')}`;
 
 /* ================= ABOUT ================= */
-const about = phero('About', 1, 'Bizcom’s <em>legal expertise</em>', 'A Victorian firm with a practical approach — advising on commercial law, property and conveyancing (VIC, NSW, QLD, WA &amp; ACT), family law, dispute resolution and litigation (VCAT &amp; the courts), and wills &amp; estates.') + `
+const about = phero('About', 1, 'Lexora’s <em>legal expertise</em>', 'A Victorian firm with a practical approach — advising on commercial law, property and conveyancing (VIC, NSW, QLD, WA &amp; ACT), family law, dispute resolution and litigation (VCAT &amp; the courts), and wills &amp; estates.') + `
 <section class="sec">
   <div class="wrap profile">
     <div class="portrait rv">
@@ -294,7 +294,7 @@ const about = phero('About', 1, 'Bizcom’s <em>legal expertise</em>', 'A Victor
     </div>
     <div>
       <div class="rv">${kicker('The Principal')}<h2>Lynn Saldanha</h2><p class="profile__role">Principal Legal Practitioner — LLB, GDLP, BA</p>
-      <p class="profile__bio">Lynn Saldanha is the Principal of Bizcom Legal. Admitted to practice as a Solicitor and Barrister in the Supreme Court in 2009. Expertise in commercial law, property law, family law and dispute resolution. Passionate about achieving the best outcomes for clients.</p>
+      <p class="profile__bio">Lynn Saldanha is the Principal of Lexora Legal. Admitted to practice as a Solicitor and Barrister in the Supreme Court in 2009. Expertise in commercial law, property law, family law and dispute resolution. Passionate about achieving the best outcomes for clients.</p>
       <p style="margin-top:32px"><a class="btn btn--red" href="contact.html">Arrange a consultation ${arrow}</a></p></div>
       <div class="rv" style="margin-top:64px">${kicker('Our approach')}<h2 style="font-size:clamp(1.8rem,3vw,2.6rem);margin-top:16px">Practical advice, <em>accountable delivery</em></h2>
       <p style="color:var(--muted);margin-top:14px;max-width:56ch">We keep advice clear and commercial — explaining your options in plain language and staying with you through to a favourable outcome.</p>
@@ -313,13 +313,13 @@ const about = phero('About', 1, 'Bizcom’s <em>legal expertise</em>', 'A Victor
   <div class="wrap">
     <div class="head"><div class="rv">${kicker('The team')}<h2>People behind <em>your matter</em></h2></div></div>
     <div class="team">
-      <article class="member rv"><span class="member__i">LS</span><h3>Lynn Saldanha</h3><small>Principal Legal Practitioner</small><p>Principal of Bizcom Legal. Admitted as a Solicitor and Barrister in the Supreme Court (2009), with expertise across commercial, property, family law and dispute resolution.</p></article>
+      <article class="member rv"><span class="member__i">LS</span><h3>Lynn Saldanha</h3><small>Principal Legal Practitioner</small><p>Principal of Lexora Legal. Admitted as a Solicitor and Barrister in the Supreme Court (2009), with expertise across commercial, property, family law and dispute resolution.</p></article>
       <article class="member rv" data-d="1"><span class="member__i">JC</span><h3>James Chen</h3><small>Senior Lawyer</small><p>Focuses on commercial and property matters — contracts, leasing, conveyancing and business transactions for clients across a range of industries.</p></article>
       <article class="member rv" data-d="2"><span class="member__i">SM</span><h3>Sarah Mitchell</h3><small>Lawyer</small><p>Works across family law and dispute resolution — property settlements, agreements and parenting matters, handled with care and clarity.</p></article>
     </div>
   </div>
 </section>
-${ctaDark('Work with <em>Bizcom Legal</em>', 'New enquiries are typically acknowledged within one business day. Tell us about your matter and we will point you to the right next step.')}`;
+${ctaDark('Work with <em>Lexora Legal</em>', 'New enquiries are typically acknowledged within one business day. Tell us about your matter and we will point you to the right next step.')}`;
 
 /* ================= SERVICES ================= */
 const services = phero('Services', 1, 'Legal services, <em>grouped by capability</em>', 'Five practice clusters covering the matters Victorian businesses and families face most — commercial, property, family law, litigation, and wills &amp; estates. One accountable practice across all of them.') + `
@@ -363,7 +363,7 @@ const resources = phero('Resources', 1, 'Important <em>information</em>', `The r
     <div class="links rv">${LINKS.map(([t, u]) => `<a href="${u}" target="_blank" rel="noopener">${t}${arrow}</a>`).join('')}</div>
   </div>
 </section>
-${ctaDark('Have a question about <em>your situation?</em>', 'General information is a starting point — for advice on your matter, speak with Bizcom Legal directly.')}`;
+${ctaDark('Have a question about <em>your situation?</em>', 'General information is a starting point — for advice on your matter, speak with Lexora Legal directly.')}`;
 
 /* ================= CONTACT ================= */
 const contact = phero('Contact', 1, 'Get in <em>touch</em>', 'New enquiries are typically acknowledged within one business day. Call us, email us, or send a confidential enquiry below.') + `
@@ -377,7 +377,7 @@ const contact = phero('Contact', 1, 'Get in <em>touch</em>', 'New enquiries are 
         <a class="ccard rv" href="${WA}" target="_blank" rel="noopener"><span>WhatsApp</span><div><b>Message us</b><small>Quick questions welcome</small></div></a>
         <a class="ccard rv" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('2 Brandon Park Drive, Wheelers Hill VIC 3150')}" target="_blank" rel="noopener"><span>Office</span><div><b>Wheelers Hill</b><small>${ADDR} — open in Google Maps</small></div></a>
       </div>
-      <div class="map rv"><iframe title="Bizcom Legal office — 2 Brandon Park Drive, Wheelers Hill VIC 3150" src="https://www.google.com/maps?q=2%20Brandon%20Park%20Drive%2C%20Wheelers%20Hill%20VIC%203150&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      <div class="map rv"><iframe title="Lexora Legal office — 2 Brandon Park Drive, Wheelers Hill VIC 3150" src="https://www.google.com/maps?q=2%20Brandon%20Park%20Drive%2C%20Wheelers%20Hill%20VIC%203150&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
     </div>
     <div class="rv" data-d="1">${form('c', 'Send a confidential enquiry', 'Tell us about your matter. We will respond within one business day.')}</div>
   </div>
@@ -386,7 +386,7 @@ const contact = phero('Contact', 1, 'Get in <em>touch</em>', 'New enquiries are 
 /* ================= PRIVACY ================= */
 const pbody = fs.readFileSync('src/privacy-body.html', 'utf8');
 const toc = [...pbody.matchAll(/<section id="([^"]+)">\s*<h2>([^<]+)<\/h2>/g)].map(m => `<a href="#${m[1]}">${m[2]}</a>`).join('');
-const privacy = phero('Privacy Policy', 1, 'Privacy <em>policy</em>', 'How Bizcom Legal collects, uses, stores, secures and discloses personal information in accordance with the Privacy Act 1988 (Cth) and the Australian Privacy Principles (APPs). Last updated: 2026.') + `
+const privacy = phero('Privacy Policy', 1, 'Privacy <em>policy</em>', 'How Lexora Legal collects, uses, stores, secures and discloses personal information in accordance with the Privacy Act 1988 (Cth) and the Australian Privacy Principles (APPs). Last updated: 2026.') + `
 <section class="sec">
   <div class="wrap legal">
     <nav class="toc" aria-label="On this page" data-toc>${toc}</nav>
@@ -395,12 +395,12 @@ const privacy = phero('Privacy Policy', 1, 'Privacy <em>policy</em>', 'How Bizco
 </section>`;
 
 const pages = [
-  { file: 'index.html', title: 'Bizcom Legal | Commercial, Property &amp; Dispute Resolution', desc: 'Bizcom Legal — a Victorian law firm led by Principal Lynn Saldanha. Practical, trusted advice across commercial, property, family law and dispute resolution.', body: home },
-  { file: 'about.html', title: 'About | Bizcom Legal', desc: 'About Bizcom Legal and Principal Lynn Saldanha — admitted Solicitor and Barrister, Supreme Court of Victoria (2009).', body: about },
-  { file: 'services.html', title: 'Services | Bizcom Legal', desc: 'Commercial, property, family law, litigation and wills & estates — one accountable Victorian practice.', body: services },
-  { file: 'resources.html', title: 'Resources | Bizcom Legal', desc: 'Free reference documents on request and helpful official Victorian and Australian links.', body: resources },
-  { file: 'contact.html', title: 'Contact | Bizcom Legal', desc: `Contact Bizcom Legal — ${PHONE}, ${EMAIL}, ${ADDR}.`, body: contact },
-  { file: 'privacy.html', title: 'Privacy Policy | Bizcom Legal', desc: 'How Bizcom Legal handles personal information under the Privacy Act 1988 (Cth) and the APPs.', body: privacy },
+  { file: 'index.html', title: 'Lexora Legal | Commercial, Property &amp; Dispute Resolution', desc: 'Lexora Legal — a Victorian law firm led by Principal Lynn Saldanha. Practical, trusted advice across commercial, property, family law and dispute resolution.', body: home },
+  { file: 'about.html', title: 'About | Lexora Legal', desc: 'About Lexora Legal and Principal Lynn Saldanha — admitted Solicitor and Barrister, Supreme Court of Victoria (2009).', body: about },
+  { file: 'services.html', title: 'Services | Lexora Legal', desc: 'Commercial, property, family law, litigation and wills & estates — one accountable Victorian practice.', body: services },
+  { file: 'resources.html', title: 'Resources | Lexora Legal', desc: 'Free reference documents on request and helpful official Victorian and Australian links.', body: resources },
+  { file: 'contact.html', title: 'Contact | Lexora Legal', desc: `Contact Lexora Legal — ${PHONE}, ${EMAIL}, ${ADDR}.`, body: contact },
+  { file: 'privacy.html', title: 'Privacy Policy | Lexora Legal', desc: 'How Lexora Legal handles personal information under the Privacy Act 1988 (Cth) and the APPs.', body: privacy },
 ];
 for (const p of pages) fs.writeFileSync(p.file, page(p));
 console.log('built', pages.map(p => p.file).join(', '));
